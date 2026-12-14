@@ -1147,10 +1147,6 @@ img {
     font-size: 10px;
   }
 
-  .hero {
-    min-height: clamp(540px, 78svh, 680px);
-  }
-
   .hero__content {
     margin-left: 7%;
   }
@@ -1189,9 +1185,8 @@ img {
   }
 
   .hero {
-    min-height: 480px;
-    min-height: clamp(480px, 66svh, 560px);
-    padding: 112px 0 68px;
+    min-height: 720px;
+    min-height: max(680px, 100svh);
   }
 
   .hero__image {
@@ -1299,8 +1294,8 @@ img {
   }
 
   .hero__content {
-    width: 76%;
-    margin: 0 0 0 7%;
+    width: 78%;
+    margin: 53px 0 0 7%;
   }
 
   .hero__eyebrow {
@@ -1309,38 +1304,23 @@ img {
   }
 
   .hero__title {
-    margin: 18px 0 14px;
-    font-size: clamp(42px, 13vw, 76px);
+    margin-top: 24px;
+    font-size: clamp(44px, 14vw, 92px);
     line-height: 0.86;
   }
 
   .hero__copy {
-    max-width: 320px;
-    margin: 16px 0 22px;
-    font-size: 16px;
-    line-height: 1.6;
-  }
-
-  .hero__socials {
-    top: 52%;
-    right: 4%;
-    gap: 8px;
-  }
-
-  .hero__socials a {
-    width: 38px;
-    height: 38px;
-  }
-
-  .hero__socials svg {
-    width: 18px;
-    height: 18px;
+    max-width: 340px;
+    font-size: 20px;
   }
 
   .hero__bottom {
     right: 4%;
-    bottom: 18px;
+    bottom: 22px;
     left: 4%;
+  }
+
+  .hero__bottom {
     font-size: clamp(7px, 1.6vw, 9px);
     letter-spacing: 0.04em;
   }
